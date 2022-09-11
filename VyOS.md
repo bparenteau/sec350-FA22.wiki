@@ -43,3 +43,10 @@ Set service dns forwarding allow-from 172.16.50.0/29
 Commit  
 Save  
 _Note: This specific configuration is for this environment and this lab, make sure to change descriptions, interfaces, and addresses to be relevant to where this is being used._
+
+#Lab 2.1: Changing VyOS password
+
+Enter Config mode with `configure`  
+Use the following format, filling in the proper username and new password:  
+> `set system login user [username] authentication plaintext-password [password]`  
+Remember to commit and save!
