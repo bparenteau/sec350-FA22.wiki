@@ -17,6 +17,7 @@ Meaning of user.notice line (grabbed from the Lab 1.1 File): ![image](https://us
 Go into the /etc/rsyslog.d/sec350.conf file on Web01.  
 Add the following line under the user.notice line  
 > `authpriv.* @172.16.50.5`  
+
 Save the document, exit, and restart the rsyslog service to make sure this takes effect  
 
 ## Drop-In File  
