@@ -3,6 +3,7 @@
 ##Installation process 
 On log01, run the following command:  
 > `curl -sO https://packages.wazuh.com/4.3/wazuh-install.sh && sudo bash ./wazuh-install.sh -a`  
+
 Additionally, add the following ports to your firewall using the listed firewall-cmd command:  
 > `firewall-cmd --add-port[number]/[type] --permanent`  
 > `1515/tcp`  
