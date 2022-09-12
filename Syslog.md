@@ -34,6 +34,6 @@ Restart rsyslog and feel free to run a few tests to make sure things are logging
 
 ## VyOS Authorization Logging 
 To allow for authentication logs to be sent from fw01 to log01, go into configure and enter the following command:  
-> `set systemc syslog host 172.16.50.5 facility authpriv level info`  
+> `set system syslog host 172.16.50.5 facility authpriv level info`  
 
 Remember to commit and save!
