@@ -21,4 +21,4 @@ Through the Wazuh dashboard, create an agent with the following config:
 > `x86_64`  
 > `172.16.150.5 (change this address if it's different for your environment)`  
 > `default` 
-Run this on the Web01 server and start the Wazuh agent on it to start collecting logs
+Run the given command on the Web01 server and start/enable the Wazuh agent with systemctl on it to start collecting logs
