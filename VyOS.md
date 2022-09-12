@@ -1,3 +1,5 @@
+Command for exporting VyOS config: show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"
+
 # Lab 1.1 fw01 Configuration
 **_Note: This specific configuration is for this environment and this lab, make sure to change descriptions, interfaces, and addresses to be relevant to where this is being used._**
 
@@ -50,4 +52,6 @@ Enter Config mode with `configure`
 Use the following format, filling in the proper username and new password:  
 > `set system login user [username] authentication plaintext-password [password]`  
 
-Remember to commit and save!
+Remember to commit and save!  
+
+## Lab 3.2 VyOS Configuration  
