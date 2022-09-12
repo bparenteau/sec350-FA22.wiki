@@ -28,9 +28,11 @@ Go into the /etc/rsyslog.conf file on Log01 and re-comment the following lines:
   
 To replace the usage of those lines, cd into /etc/rsyslog.d/ Log01 and run the following command while sudoed:  
 > `wget https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf`  
+
 Restart rsyslog and feel free to run a few tests to make sure things are logging properly now. You will find these logs in `/var/log/remote-syslog/` in directories specific to each system the logs are originating from.  
 
 ## VyOS Authorization Logging 
 To allow for authentication logs to be sent from fw01 to log01, go into configure and enter the following command:  
 > `set systemc syslog host 172.16.50.5 facility authpriv level info`  
+
 Remember to commit and save!
