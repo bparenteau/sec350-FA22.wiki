@@ -49,4 +49,5 @@ _Note: This specific configuration is for this environment and this lab, make su
 Enter Config mode with `configure`  
 Use the following format, filling in the proper username and new password:  
 > `set system login user [username] authentication plaintext-password [password]`  
+
 Remember to commit and save!
