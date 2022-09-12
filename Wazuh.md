@@ -11,6 +11,7 @@ Additionally, add the following ports to your firewall using the listed firewall
 > `514/udp`  
 > `55000/tcp`  
 > `443/tcp`  
+Make sure to systemctl enable **BOTH** wazuh-indexer and wazuh-dashboard
 **NOTE:** when accessing Wazuh from a browser, make sure you add https:// before the address or it will not connect
 
 ## Web01 Agent Setup  
